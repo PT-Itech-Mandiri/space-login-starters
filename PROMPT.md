@@ -2,8 +2,8 @@
 
 Raw text, nothing else, to copy from GitHub's Raw view / Teks mentah untuk disalin dari tampilan Raw GitHub:
 
-- English: [`prompts/prompt.en.txt`](prompts/prompt.en.txt) ([raw](https://raw.githubusercontent.com/CMMhero/space-login-starters/main/prompts/prompt.en.txt))
-- Bahasa Indonesia: [`prompts/prompt.id.txt`](prompts/prompt.id.txt) ([raw](https://raw.githubusercontent.com/CMMhero/space-login-starters/main/prompts/prompt.id.txt))
+- English: [`prompts/prompt.en.txt`](prompts/prompt.en.txt) ([raw](https://raw.githubusercontent.com/PT-Itech-Mandiri/space-login-starters/main/prompts/prompt.en.txt))
+- Bahasa Indonesia: [`prompts/prompt.id.txt`](prompts/prompt.id.txt) ([raw](https://raw.githubusercontent.com/PT-Itech-Mandiri/space-login-starters/main/prompts/prompt.id.txt))
 
 
 Paste one of these prompts into an agent session (Claude Code, Codex, ...) inside your app's repo, on any machine. It only needs this public repo. You still register the app and create the client secret yourself in Space God Mode: see [`docs/REGISTER-APP.md`](docs/REGISTER-APP.md).
@@ -15,7 +15,7 @@ Tempel salah satu prompt ini ke sesi agent di dalam repo aplikasi Anda, di mesin
 ```
 Add "Sign in with Space" (OIDC) to this app. The reference is the public starters repo.
 
-1. Clone https://github.com/CMMhero/space-login-starters into a scratch directory outside this repo. Read, in order:
+1. Clone https://github.com/PT-Itech-Mandiri/space-login-starters into a scratch directory outside this repo. Read, in order:
    AGENTS.md, docs/CONTRACT.md, docs/PROTOCOL.md, docs/REGISTER-APP.md, and
    the closest example to this stack: examples/<closest example> (others: python-react, node-react,
    nextjs, laravel, php).
@@ -49,7 +49,7 @@ Add "Sign in with Space" (OIDC) to this app. The reference is the public starter
 ```
 Tambahkan "Sign in with Space" (OIDC) ke aplikasi ini. Acuannya adalah repo starter publik.
 
-1. Clone https://github.com/CMMhero/space-login-starters ke folder sementara di luar repo ini. Baca berurutan:
+1. Clone https://github.com/PT-Itech-Mandiri/space-login-starters ke folder sementara di luar repo ini. Baca berurutan:
    AGENTS.md, docs/CONTRACT.md, docs/PROTOCOL.md, docs/REGISTER-APP.md, dan contoh yang
    paling dekat dengan stack ini: examples/<closest example> (lainnya: python-react, node-react,
    nextjs, laravel, php).

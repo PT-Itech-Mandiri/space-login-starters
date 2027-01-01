@@ -111,7 +111,7 @@ Tempel salah satu prompt ini ke sesi agent di dalam repo aplikasi Anda, di mesin
 ```
 Add "Sign in with Space" (OIDC) to this app. The reference is the public starters repo.
 
-1. Clone https://github.com/CMMhero/space-login-starters into a scratch directory outside this repo. Read, in order:
+1. Clone https://github.com/PT-Itech-Mandiri/space-login-starters into a scratch directory outside this repo. Read, in order:
    AGENTS.md, docs/CONTRACT.md, docs/PROTOCOL.md, docs/REGISTER-APP.md, and
    the closest example to this stack: examples/laravel (others: python-react, node-react,
    nextjs, laravel, php).
@@ -145,7 +145,7 @@ Add "Sign in with Space" (OIDC) to this app. The reference is the public starter
 ```
 Tambahkan "Sign in with Space" (OIDC) ke aplikasi ini. Acuannya adalah repo starter publik.
 
-1. Clone https://github.com/CMMhero/space-login-starters ke folder sementara di luar repo ini. Baca berurutan:
+1. Clone https://github.com/PT-Itech-Mandiri/space-login-starters ke folder sementara di luar repo ini. Baca berurutan:
    AGENTS.md, docs/CONTRACT.md, docs/PROTOCOL.md, docs/REGISTER-APP.md, dan contoh yang
    paling dekat dengan stack ini: examples/laravel (lainnya: python-react, node-react,
    nextjs, laravel, php).

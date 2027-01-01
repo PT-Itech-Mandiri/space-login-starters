@@ -1,6 +1,6 @@
 Add "Sign in with Space" (OIDC) to this app. The reference is the public starters repo.
 
-1. Clone https://github.com/CMMhero/space-login-starters into a scratch directory outside this repo. Read, in order:
+1. Clone https://github.com/PT-Itech-Mandiri/space-login-starters into a scratch directory outside this repo. Read, in order:
    AGENTS.md, docs/CONTRACT.md, docs/PROTOCOL.md, docs/REGISTER-APP.md, and
    the example closest to this stack under examples/ (python-react, node-react,
    nextjs, laravel or php).
